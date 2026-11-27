@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- STEP 1: LOGIN -->
+  <div id="loginBox">
+    <h2>Login</h2>
+    Username: <input type="text" id="username"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    <button onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+  </div>
+
+  <!-- STEP 2: REGISTRATION FORM -->
+  <div id="formBox" style="display:none;">
+    <h2>Student Registration</h2>
+
+    Student Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Age: <input type="number" id="age"><br><br>
+    Phone: <input type="text" id="phone"><br><br>
+    DOB: <input type="date" id="dob"><br><br>
+
+    Gender:
+    <select id="gender">
+      <option value="">Select</option>
+      <option>Male</option>
+      <option>Female</option>
+    </select><br><br>
+
+    Dept:
+    <select id="dept">
+      <option value="">Select</option>
+      <option>CSE</option>
+      <option>ECE</option>
+      <option>EEE</option>
+    </select><br><br>
+
+    Event:
+    <select id="event">
+      <option value="">Select</option>
+      <option>Hackathon</option>
+      <option>Quiz</option>
+      <option>Sports</option>
+    </select><br><br>
+
+    Address:<br>
+    <textarea id="address"></textarea><br><br>
+
+    <button onclick="submitForm()">Submit</button>
+    <p id="formMsg"></p>
+  </div>
+
+  <!-- STEP 3: SUCCESS MESSAGE -->
+  <div id="successBox" style="display:none;">
+    <h2>Registered Successfully</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
